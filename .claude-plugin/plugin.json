@@ -9,6 +9,7 @@
         "url": "https://enriq.ai"
     },
     "homepage": "https://enriq.ai/en/mcp",
+    "repository": "https://github.com/enriq-ai/plugin",
     "license": "MIT",
     "keywords": [
         "google ads",
