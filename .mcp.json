@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "enriq": {
+            "type": "http",
+            "url": "https://api.enriq.ai/mcp"
+        }
+    }
+}

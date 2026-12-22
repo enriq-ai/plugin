@@ -1,0 +1,31 @@
+{
+    "name": "enriq-ai",
+    "displayName": "Enriq.ai",
+    "version": "1.2.0",
+    "description": "AI analyst for Google Ads, Meta Ads (Facebook & Instagram), TikTok Ads, LinkedIn Ads and Snapchat Ads. Cut wasted spend, explain ROAS and CPA changes, see where to scale. Read-only on your ad accounts.",
+    "author": {
+        "name": "Enriq.ai",
+        "email": "support@enriq.ai",
+        "url": "https://enriq.ai"
+    },
+    "homepage": "https://enriq.ai/en/mcp",
+    "license": "MIT",
+    "keywords": [
+        "google ads",
+        "meta ads",
+        "facebook ads",
+        "instagram ads",
+        "tiktok ads",
+        "linkedin ads",
+        "snapchat ads",
+        "ppc",
+        "roas",
+        "cpa",
+        "ads audit"
+    ],
+    "icon": "./assets/logo.png",
+    "documentationUrl": "https://enriq.ai/en/mcp",
+    "supportUrl": "https://enriq.ai/en/faq",
+    "privacyPolicyUrl": "https://enriq.ai/en/privacy",
+    "termsOfServiceUrl": "https://enriq.ai/en/terms"
+}
