@@ -22,7 +22,7 @@ Past work reads at once. Go to step 2 when the request needs a new analysis.
 
 Call `send_message`, or the focused audit tool that matches the request. Each field has one job:
 
-- `message`: the user's own words, in their language, as they typed them. When part of their message is work for you (write an email, edit a file, use another tool), send the part about their ads and do yours with the answer.
+- `message`: what the user asks about their ads, in their language and as short as they put it, with the accounts, campaigns, dates and figures they named. Leave out the rest of their message: personal details the request does not need, and work meant for you (write an email, edit a file, use another tool), which you do with the answer.
 - `assistantNote`: everything you add, such as what "it" or "the second one" refers to in your chat, or the format you need back.
 - `documents`: a file, page or text their words refer to. Pass each one once: Enriq keeps it.
 - `conversationId`: the id of the current Enriq conversation, for every request that builds on it, a deeper audit of the same accounts included. A new subject starts without it.
@@ -56,7 +56,7 @@ Some answers carry more than text:
 ## 5. Follow through
 
 - Enriq only reads the ad accounts, so the user makes a recommended change in the ad platform. Once they say it is done, mark the action done with `update_action`.
-- For an analysis that should repeat, call `create_routine` with the user's words. It is saved paused: show the user what it will check and when, then activate it with `update_routine` once they agree.
+- For an analysis that should repeat, call `create_routine` with what to check and when. It is saved paused: show the user what it will check and when, then activate it with `update_routine` once they agree.
 - When the user says an answer was right or wrong, record it with `rate_answer`.
 
 ## When a call is refused
