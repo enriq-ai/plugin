@@ -1,5 +1,4 @@
 {
-    "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name": "enriq-ai",
     "version": "1.2.0",
     "description": "AI analyst for Google Ads, Meta Ads (Facebook & Instagram), TikTok Ads, LinkedIn Ads and Snapchat Ads. Cut wasted spend, explain ROAS and CPA changes, see where to scale. Read-only on your ad accounts.",
@@ -22,41 +21,43 @@
         "cpa",
         "ads audit"
     ],
+    "skills": "./skills/",
+    "mcpServers": "./.mcp.json",
+    "interface": {
+        "displayName": "Enriq.ai",
+        "shortDescription": "Google Ads & Meta Ads analyst",
+        "longDescription": "Enriq.ai is an AI analyst for Google Ads, Meta Ads (Facebook Ads and Instagram Ads), TikTok Ads, LinkedIn Ads and Snapchat Ads. Connect your ad accounts once, then ask ChatGPT about your campaigns in plain words, like you would ask an expert. One question can cover several accounts and platforms. Enriq.ai reads your live data, runs the analysis and answers with your numbers and clear next steps.\n\nBuilt for business owners, marketing managers, media buyers, freelancers, small agencies and e-commerce teams who run their own ads.\n\nGrow:\n• Which new audiences or campaign types should I test?\n• What ads are my competitors running, and what can I learn from them?\n• Which new keywords could bring me customers, and at what cost?\n• How far can I scale my best campaign before my ROAS drops?\n• Is TikTok Ads or LinkedIn Ads worth testing for my business?\n\nFix and save:\n• Where am I wasting budget on Google Ads?\n• Why did my Meta Ads CPA jump this week?\n• Run a full audit of my ad accounts.\n• Prepare this month's ads report for my client.\n\nWhat it covers: account audits, wasted spend, performance drops, ROAS and CPA, search terms and negative keywords, Quality Score, Performance Max and Advantage+, creative fatigue and conversion tracking. For growth: where to scale, keyword ideas with volume and cost forecasts, new audiences, channels and campaign types to test, competitor ads from the Meta and LinkedIn Ad Libraries, and a first campaign plan. It also reads Google Analytics 4, Google Search Console and Google Merchant Center, and remembers your business, goals and constraints.\n\nFrom ChatGPT you can also open past conversations and reports, follow up on recommended actions and schedule recurring analyses, such as a weekly spend review.\n\nEnriq.ai never changes a campaign, a budget or a setting in your ad accounts.\n\nRequires an Enriq.ai account with at least one ad account connected.",
+        "developerName": "Enriq.ai",
+        "category": "Business & Operations",
+        "capabilities": [
+            "Audit Google Ads accounts: search terms, negative keywords, Quality Score and wasted spend",
+            "Explain CPA, ROAS and CPC changes on Google, Meta, TikTok, LinkedIn and Snapchat Ads",
+            "Spot creative fatigue and delivery issues in Meta Ads",
+            "Compare several ad accounts and platforms in one question",
+            "Check conversion tracking against Google Analytics 4",
+            "Diagnose Merchant Center feeds, product catalogs and Search Console traffic",
+            "Find where to scale and forecast keyword volume and cost",
+            "Research search results and competitors' ads from the Meta and LinkedIn Ad Libraries",
+            "Write reports and spreadsheets, and schedule recurring analyses",
+            "Analyze TikTok Ads, LinkedIn Ads and Snapchat Ads campaigns",
+            "Audit Performance Max and Advantage+ campaigns",
+            "Prepare monthly ads reports for your clients"
+        ],
+        "websiteURL": "https://enriq.ai/en/mcp",
+        "supportURL": "https://enriq.ai/en/faq",
+        "privacyPolicyURL": "https://enriq.ai/en/privacy",
+        "termsOfServiceURL": "https://enriq.ai/en/terms",
+        "defaultPrompt": [
+            "Audit my Google Ads account: wasted spend, search terms to exclude and Quality Score issues, ranked by impact.",
+            "Compare my Google Ads and Meta Ads results this month and tell me where to move budget.",
+            "Why did my Meta Ads CPA jump this week, and which ad sets or creatives caused it?"
+        ],
+        "brandColor": "#0074FF",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+    },
     "extensions": {
         "com.openai": {
-            "interface": {
-                "displayName": "Enriq.ai",
-                "shortDescription": "Google Ads & Meta Ads analyst",
-                "longDescription": "Enriq.ai is an AI analyst for Google Ads, Meta Ads (Facebook Ads and Instagram Ads), TikTok Ads, LinkedIn Ads and Snapchat Ads. Connect your ad accounts once, then ask ChatGPT about your campaigns in plain words, like you would ask an expert. One question can cover several accounts and platforms. Enriq.ai reads your live data, runs the analysis and answers with your numbers and clear next steps.\n\nBuilt for business owners, marketing managers, media buyers, freelancers, small agencies and e-commerce teams who run their own ads.\n\nGrow:\n• Which new audiences or campaign types should I test?\n• What ads are my competitors running, and what can I learn from them?\n• Which new keywords could bring me customers, and at what cost?\n• How far can I scale my best campaign before my ROAS drops?\n• Is TikTok Ads or LinkedIn Ads worth testing for my business?\n\nFix and save:\n• Where am I wasting budget on Google Ads?\n• Why did my Meta Ads CPA jump this week?\n• Run a full audit of my ad accounts.\n• Prepare this month's ads report for my client.\n\nWhat it covers: account audits, wasted spend, performance drops, ROAS and CPA, search terms and negative keywords, Quality Score, Performance Max and Advantage+, creative fatigue and conversion tracking. For growth: where to scale, keyword ideas with volume and cost forecasts, new audiences, channels and campaign types to test, competitor ads from the Meta and LinkedIn Ad Libraries, and a first campaign plan. It also reads Google Analytics 4, Google Search Console and Google Merchant Center, and remembers your business, goals and constraints.\n\nFrom ChatGPT you can also open past conversations and reports, follow up on recommended actions and schedule recurring analyses, such as a weekly spend review.\n\nEnriq.ai never changes a campaign, a budget or a setting in your ad accounts.\n\nRequires an Enriq.ai account with at least one ad account connected.",
-                "developerName": "Enriq.ai",
-                "category": "Business & Operations",
-                "capabilities": [
-                    "Audit Google Ads accounts: search terms, negative keywords, Quality Score and wasted spend",
-                    "Explain CPA, ROAS and CPC changes on Google, Meta, TikTok, LinkedIn and Snapchat Ads",
-                    "Spot creative fatigue and delivery issues in Meta Ads",
-                    "Compare several ad accounts and platforms in one question",
-                    "Check conversion tracking against Google Analytics 4",
-                    "Diagnose Merchant Center feeds, product catalogs and Search Console traffic",
-                    "Find where to scale and forecast keyword volume and cost",
-                    "Research search results and competitors' ads from the Meta and LinkedIn Ad Libraries",
-                    "Write reports and spreadsheets, and schedule recurring analyses",
-                    "Analyze TikTok Ads, LinkedIn Ads and Snapchat Ads campaigns",
-                    "Audit Performance Max and Advantage+ campaigns",
-                    "Prepare monthly ads reports for your clients"
-                ],
-                "websiteURL": "https://enriq.ai/en/mcp",
-                "supportURL": "https://enriq.ai/en/faq",
-                "privacyPolicyURL": "https://enriq.ai/en/privacy",
-                "termsOfServiceURL": "https://enriq.ai/en/terms",
-                "defaultPrompt": [
-                    "Audit my Google Ads account: wasted spend, search terms to exclude and Quality Score issues, ranked by impact.",
-                    "Compare my Google Ads and Meta Ads results this month and tell me where to move budget.",
-                    "Why did my Meta Ads CPA jump this week, and which ad sets or creatives caused it?"
-                ],
-                "brandColor": "#0074FF",
-                "composerIcon": "./assets/logo.png",
-                "logo": "./assets/logo.png"
-            },
             "review": {
                 "test_cases": {
                     "positive": [

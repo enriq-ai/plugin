@@ -23,7 +23,7 @@
         "cpa",
         "ads audit"
     ],
-    "icon": "./assets/logo.png",
+    "icon": "./.claude-plugin/icon.png",
     "documentationUrl": "https://enriq.ai/en/mcp",
     "supportUrl": "https://enriq.ai/en/faq",
     "privacyPolicyUrl": "https://enriq.ai/en/privacy",
